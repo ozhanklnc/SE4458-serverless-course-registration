@@ -1,0 +1,54 @@
+{
+  "Name": "<stack>-registration-file-uploaded",
+  "EventBusName": "default",
+  "State": "ENABLED",
+  "Description": "Starts the registration workflow for new JSON files under incoming/ in the requests bucket only. Files written by the system (results/, reports bucket) never match, so no recursive executions.",
+  "EventPattern": {
+    "source": [
+      "aws.s3"
+    ],
+    "detail-type": [
+      "Object Created"
+    ],
+    "detail": {
+      "bucket": {
+        "name": [
+          "<stack>-requests-<account-id>"
+        ]
+      },
+      "object": {
+        "key": [
+          {
+            "wildcard": "incoming/*.json"
+          }
+        ]
+      }
+    }
+  },
+  "Targets": [
+    {
+      "Id": "RegistrationWorkflow",
+      "Arn": "arn:aws:states:<region>:<account-id>:stateMachine:<stack>-registration-workflow",
+      "RoleArn": "arn:aws:iam::<account-id>:role/<EventBridgeStartRegistrationRole>",
+      "InputTransformer": {
+        "InputPathsMap": {
+          "bucket": "$.detail.bucket.name",
+          "key": "$.detail.object.key",
+          "etag": "$.detail.object.etag",
+          "size": "$.detail.object.size",
+          "eventId": "$.id",
+          "eventTime": "$.time"
+        },
+        "InputTemplate": "{\"bucket\": <bucket>, \"key\": <key>, \"eTag\": <etag>, \"size\": <size>, \"eventId\": <eventId>, \"eventTime\": <eventTime>}"
+      },
+      "RetryPolicy": {
+        "MaximumRetryAttempts": 10,
+        "MaximumEventAgeInSeconds": 3600
+      },
+      "DeadLetterConfig": {
+        "Arn": "arn:aws:sqs:<region>:<account-id>:<stack>-registration-events-dlq"
+      }
+    }
+  ],
+  "_note": "Deployed from template.yaml (resource RegistrationUploadRule). This file documents the effective configuration. The S3 bucket has EventBridge notifications enabled (NotificationConfiguration.EventBridgeConfiguration)."
+}

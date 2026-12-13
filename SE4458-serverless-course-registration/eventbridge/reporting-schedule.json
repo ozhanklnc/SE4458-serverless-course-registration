@@ -1,0 +1,19 @@
+{
+  "Name": "<stack>-registration-summary-report",
+  "ScheduleExpression": "rate(5 minutes)",
+  "ScheduleExpressionTimezone": "UTC",
+  "FlexibleTimeWindow": {
+    "Mode": "OFF"
+  },
+  "State": "ENABLED",
+  "Target": {
+    "Arn": "arn:aws:states:<region>:<account-id>:stateMachine:<stack>-reporting-workflow",
+    "RoleArn": "arn:aws:iam::<account-id>:role/<SchedulerStartReportRole>",
+    "Input": "{\"semester\": \"2026-FALL\", \"windowMinutes\": 5}",
+    "RetryPolicy": {
+      "MaximumRetryAttempts": 3,
+      "MaximumEventAgeInSeconds": 300
+    }
+  },
+  "_note": "Deployed from template.yaml (resource ReportingSchedule). Production: rate(1 hour) or cron(0 6 * * ? *) during the registration period. Disable after the demo: sam deploy --parameter-overrides ReportScheduleState=DISABLED"
+}

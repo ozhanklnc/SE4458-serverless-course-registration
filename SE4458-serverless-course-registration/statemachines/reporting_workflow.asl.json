@@ -1,0 +1,143 @@
+{
+  "Comment": "SE4458 - Scheduled registration summary report. Triggered by EventBridge Scheduler.",
+  "StartAt": "PrepareReportContext",
+  "States": {
+    "PrepareReportContext": {
+      "Type": "Pass",
+      "Parameters": {
+        "semester.$": "$.semester",
+        "windowMinutes.$": "$.windowMinutes",
+        "reportTime.$": "$$.Execution.StartTime",
+        "executionId.$": "$$.Execution.Id"
+      },
+      "Next": "CollectStatistics"
+    },
+    "CollectStatistics": {
+      "Type": "Parallel",
+      "Comment": "Registration statistics and section occupancy are independent.",
+      "Branches": [
+        {
+          "StartAt": "AggregateRegistrations",
+          "States": {
+            "AggregateRegistrations": {
+              "Type": "Task",
+              "Comment": "Counts by status.",
+              "Resource": "${AggregateRegistrationsFunctionArn}",
+              "Retry": [
+                {
+                  "ErrorEquals": [
+                    "TransientServiceError",
+                    "Lambda.ServiceException",
+                    "Lambda.AWSLambdaException",
+                    "Lambda.SdkClientException",
+                    "Lambda.TooManyRequestsException"
+                  ],
+                  "IntervalSeconds": 2,
+                  "MaxAttempts": 3,
+                  "BackoffRate": 2.0,
+                  "JitterStrategy": "FULL"
+                }
+              ],
+              "End": true
+            }
+          }
+        },
+        {
+          "StartAt": "AggregateSections",
+          "States": {
+            "AggregateSections": {
+              "Type": "Task",
+              "Comment": "Occupancy per section.",
+              "Resource": "${AggregateSectionsFunctionArn}",
+              "Retry": [
+                {
+                  "ErrorEquals": [
+                    "TransientServiceError",
+                    "Lambda.ServiceException",
+                    "Lambda.AWSLambdaException",
+                    "Lambda.SdkClientException",
+                    "Lambda.TooManyRequestsException"
+                  ],
+                  "IntervalSeconds": 2,
+                  "MaxAttempts": 3,
+                  "BackoffRate": 2.0,
+                  "JitterStrategy": "FULL"
+                }
+              ],
+              "End": true
+            }
+          }
+        }
+      ],
+      "ResultSelector": {
+        "registrations.$": "$[0]",
+        "sections.$": "$[1]"
+      },
+      "ResultPath": "$.statistics",
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.ALL"
+          ],
+          "ResultPath": "$.error",
+          "Next": "ReportFailed"
+        }
+      ],
+      "Next": "BuildAndStoreReport"
+    },
+    "BuildAndStoreReport": {
+      "Type": "Task",
+      "Comment": "Write JSON + CSV report to the reports bucket.",
+      "Resource": "${BuildReportFunctionArn}",
+      "ResultPath": "$.report",
+      "Retry": [
+        {
+          "ErrorEquals": [
+            "TransientServiceError",
+            "Lambda.ServiceException",
+            "Lambda.AWSLambdaException",
+            "Lambda.SdkClientException",
+            "Lambda.TooManyRequestsException"
+          ],
+          "IntervalSeconds": 2,
+          "MaxAttempts": 3,
+          "BackoffRate": 2.0,
+          "JitterStrategy": "FULL"
+        }
+      ],
+      "Catch": [
+        {
+          "ErrorEquals": [
+            "States.ALL"
+          ],
+          "ResultPath": "$.error",
+          "Next": "ReportFailed"
+        }
+      ],
+      "Next": "WasThereActivity"
+    },
+    "WasThereActivity": {
+      "Type": "Choice",
+      "Choices": [
+        {
+          "Variable": "$.report.processedInLastInterval",
+          "NumericGreaterThan": 0,
+          "Next": "ReportGenerated"
+        }
+      ],
+      "Default": "ReportGeneratedNoNewActivity"
+    },
+    "ReportGenerated": {
+      "Type": "Succeed"
+    },
+    "ReportGeneratedNoNewActivity": {
+      "Type": "Succeed",
+      "Comment": "Report still stored; it states that no requests were processed in the interval."
+    },
+    "ReportFailed": {
+      "Type": "Fail",
+      "ErrorPath": "$.error.Error",
+      "CausePath": "$.error.Cause"
+    }
+  }
+}
