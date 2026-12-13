@@ -1,0 +1,418 @@
+[
+  {
+    "studentId": "STU-101",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-101",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-101",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-101",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-106",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-106",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-106",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-106",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-107",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-107",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-107",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-107",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-108",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-108",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-108",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-108",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-109",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-109",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-109",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-109",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-110",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-110",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-110",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-110",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-111",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-111",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-111",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-111",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-114",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-114",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-114",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-114",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-104",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CC"
+  },
+  {
+    "studentId": "STU-104",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "FAILED",
+    "grade": "FF"
+  },
+  {
+    "studentId": "STU-104",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-105",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-105",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-112",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-112",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-112",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-112",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-112",
+    "courseAttempt": "SE3308#2025-FALL",
+    "courseId": "SE3308",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-113",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-113",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-113",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-113",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-113",
+    "courseAttempt": "SE3308#2025-FALL",
+    "courseId": "SE3308",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-103",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "BA"
+  },
+  {
+    "studentId": "STU-103",
+    "courseAttempt": "SE2224#2025-SPRING",
+    "courseId": "SE2224",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "BB"
+  },
+  {
+    "studentId": "STU-103",
+    "courseAttempt": "SE2230#2025-SPRING",
+    "courseId": "SE2230",
+    "term": "2025-SPRING",
+    "completionStatus": "COMPLETED",
+    "grade": "AA"
+  },
+  {
+    "studentId": "STU-103",
+    "courseAttempt": "MATH2201#2025-FALL",
+    "courseId": "MATH2201",
+    "term": "2025-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "CB"
+  },
+  {
+    "studentId": "STU-102",
+    "courseAttempt": "SE1105#2024-FALL",
+    "courseId": "SE1105",
+    "term": "2024-FALL",
+    "completionStatus": "COMPLETED",
+    "grade": "DD"
+  }
+]

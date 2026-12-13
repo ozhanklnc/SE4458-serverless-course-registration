@@ -1,0 +1,211 @@
+[
+  {
+    "courseId": "SE4458",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE4458#01",
+    "courseName": "Software for Large Scale Systems",
+    "capacity": 40,
+    "enrolledCount": 12,
+    "seedEnrolledCount": 12,
+    "schedule": [
+      {
+        "day": "MON",
+        "start": "09:00",
+        "end": "11:50"
+      }
+    ],
+    "instructor": "Dr. A. Yildiz"
+  },
+  {
+    "courseId": "SE4458",
+    "sectionKey": "2026-FALL#02",
+    "sectionId": "02",
+    "semester": "2026-FALL",
+    "courseSection": "SE4458#02",
+    "courseName": "Software for Large Scale Systems",
+    "capacity": 40,
+    "enrolledCount": 5,
+    "seedEnrolledCount": 5,
+    "schedule": [
+      {
+        "day": "THU",
+        "start": "13:00",
+        "end": "15:50"
+      }
+    ],
+    "instructor": "Dr. A. Yildiz"
+  },
+  {
+    "courseId": "SE3355",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE3355#01",
+    "courseName": "Web Development",
+    "capacity": 35,
+    "enrolledCount": 10,
+    "seedEnrolledCount": 10,
+    "schedule": [
+      {
+        "day": "MON",
+        "start": "13:00",
+        "end": "15:50"
+      }
+    ],
+    "instructor": "Dr. B. Er"
+  },
+  {
+    "courseId": "SE3355",
+    "sectionKey": "2026-FALL#02",
+    "sectionId": "02",
+    "semester": "2026-FALL",
+    "courseSection": "SE3355#02",
+    "courseName": "Web Development",
+    "capacity": 35,
+    "enrolledCount": 8,
+    "seedEnrolledCount": 8,
+    "schedule": [
+      {
+        "day": "TUE",
+        "start": "09:00",
+        "end": "11:50"
+      }
+    ],
+    "instructor": "Dr. B. Er"
+  },
+  {
+    "courseId": "SE4402",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE4402#01",
+    "courseName": "Software Testing",
+    "capacity": 30,
+    "enrolledCount": 3,
+    "seedEnrolledCount": 3,
+    "schedule": [
+      {
+        "day": "WED",
+        "start": "09:00",
+        "end": "11:50"
+      }
+    ],
+    "instructor": "Dr. C. Ok"
+  },
+  {
+    "courseId": "SE3308",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE3308#01",
+    "courseName": "Database Systems",
+    "capacity": 40,
+    "enrolledCount": 20,
+    "seedEnrolledCount": 20,
+    "schedule": [
+      {
+        "day": "MON",
+        "start": "10:00",
+        "end": "12:50"
+      }
+    ],
+    "instructor": "Dr. D. Tan"
+  },
+  {
+    "courseId": "SE3354",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE3354#01",
+    "courseName": "Software Engineering",
+    "capacity": 50,
+    "enrolledCount": 30,
+    "seedEnrolledCount": 30,
+    "schedule": [
+      {
+        "day": "FRI",
+        "start": "09:00",
+        "end": "11:50"
+      }
+    ],
+    "instructor": "Dr. E. Uz"
+  },
+  {
+    "courseId": "SE4475",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE4475#01",
+    "courseName": "Machine Learning",
+    "capacity": 25,
+    "enrolledCount": 25,
+    "seedEnrolledCount": 25,
+    "schedule": [
+      {
+        "day": "THU",
+        "start": "09:00",
+        "end": "11:50"
+      }
+    ],
+    "instructor": "Dr. F. Can"
+  },
+  {
+    "courseId": "SE4410",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE4410#01",
+    "courseName": "Cloud Computing",
+    "capacity": 20,
+    "enrolledCount": 19,
+    "seedEnrolledCount": 19,
+    "schedule": [
+      {
+        "day": "WED",
+        "start": "13:00",
+        "end": "15:50"
+      }
+    ],
+    "instructor": "Dr. G. Ay"
+  },
+  {
+    "courseId": "MATH2201",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "MATH2201#01",
+    "courseName": "Probability and Statistics",
+    "capacity": 60,
+    "enrolledCount": 40,
+    "seedEnrolledCount": 40,
+    "schedule": [
+      {
+        "day": "TUE",
+        "start": "13:00",
+        "end": "15:50"
+      }
+    ],
+    "instructor": "Dr. H. Sen"
+  },
+  {
+    "courseId": "SE2224",
+    "sectionKey": "2026-FALL#01",
+    "sectionId": "01",
+    "semester": "2026-FALL",
+    "courseSection": "SE2224#01",
+    "courseName": "Data Structures",
+    "capacity": 45,
+    "enrolledCount": 30,
+    "seedEnrolledCount": 30,
+    "schedule": [
+      {
+        "day": "FRI",
+        "start": "13:00",
+        "end": "15:50"
+      }
+    ],
+    "instructor": "Dr. I. Gul"
+  }
+]
